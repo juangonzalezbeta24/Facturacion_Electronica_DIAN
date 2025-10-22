@@ -1,0 +1,19 @@
+# Entorno virtual
+venv/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Archivos de configuración o sensibles
+.env
+*.log
+*.key
+
+# Archivos XML y ZIP generados
+*.xml
+*.zip
+
+# Archivos temporales
+*.tmp
+.DS_Store
